@@ -174,8 +174,10 @@ object DeviceNameResolver {
         }
 
         // Hardware signatures for known OnePlus targets
-        if (brand.contains("oneplus") || model.contains("CPH2649", ignoreCase = true)) {
-            if (model.contains("CPH2649", ignoreCase = true)) {
+        if (brand.contains("oneplus")) {
+            if (model.contains("CPH2649", ignoreCase = true) ||
+                model.contains("CPH2653", ignoreCase = true)
+            ) {
                 cachedDeviceName = "OnePlus 13"
                 saveToCache(context, "OnePlus 13")
                 return "OnePlus 13"
